@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sign up | Canva</title><link rel="stylesheet" href="/output.css"><link rel="stylesheet" href="/icons/css/all.min.css"></head>
+<body class="flex min-h-screen flex-col bg-[#faf8ff] text-gray-900">
+<!-- APP_HEADER -->
+<main class="flex-1 px-5"><div class="mx-auto my-10 w-full max-w-md rounded-3xl border border-purple-100 bg-white p-7 shadow-sm sm:p-9"><p class="font-semibold text-purple-600">Start creating today</p><h1 class="mt-2 text-3xl font-bold">Create your account</h1>
+<form method="post" action="/register" class="mt-7 space-y-4"><!-- CSRF --><input type="hidden" name="next" value="<!-- NEXT -->">
+<label class="block text-sm font-semibold">Full name<input name="name" type="text" required maxlength="80" autocomplete="name" class="mt-1 block w-full rounded-xl border border-gray-300 bg-white px-3 py-3 text-gray-900 outline-none focus:border-purple-500 focus:ring-2 focus:ring-purple-100"></label>
+<label class="block text-sm font-semibold">Email address<input name="email" type="email" required maxlength="254" autocomplete="email" class="mt-1 block w-full rounded-xl border border-gray-300 bg-white px-3 py-3 text-gray-900 outline-none focus:border-purple-500 focus:ring-2 focus:ring-purple-100"></label>
+<label class="block text-sm font-semibold">Password (at least 8 characters)<input name="password" type="password" required minlength="8" maxlength="72" autocomplete="new-password" class="mt-1 block w-full rounded-xl border border-gray-300 bg-white px-3 py-3 text-gray-900 outline-none focus:border-purple-500 focus:ring-2 focus:ring-purple-100"></label>
+<label class="block text-sm font-semibold">Confirm password<input name="confirmPassword" type="password" required minlength="8" maxlength="72" autocomplete="new-password" class="mt-1 block w-full rounded-xl border border-gray-300 bg-white px-3 py-3 text-gray-900 outline-none focus:border-purple-500 focus:ring-2 focus:ring-purple-100"></label>
+<button class="rounded-xl bg-purple-600 px-5 py-3 font-semibold text-white hover:bg-purple-700 w-full">Sign up</button></form><p class="mt-5 text-center text-sm text-gray-600">Already registered? <a href="/login.html?next=<!-- NEXT_URL -->" class="font-semibold text-purple-700">Log in</a></p></div></main><!-- APP_FOOTER -->
+<script src="/js/render.js" defer></script><script src="/js/layout.js" defer></script>
+</body></html>

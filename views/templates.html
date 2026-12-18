@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Templates | Canva Inspired</title>
+
+    <link rel="stylesheet"
+          href="/icons/css/all.min.css">
+    <link href="/output.css" rel="stylesheet">
+</head>
+
+<body class="overflow-x-hidden bg-white text-gray-900">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="fixed left-0 top-0 z-50 hidden h-screen w-20 flex-col items-center border-r border-gray-200 bg-white py-5 md:flex">
+
+        <!-- Canva-style Logo -->
+        <a href="/index.html"
+           aria-label="Canva Home"
+           title="Canva Home"
+           class="mb-8 mt-1 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-500 via-blue-500 to-purple-600 text-3xl font-extrabold italic text-white shadow-md">
+            C
+        </a>
+
+        <!-- Sidebar Navigation -->
+        <nav class="flex w-full flex-col gap-1 px-1 text-xs font-medium text-gray-700">
+
+            <a href="/index.html"
+               class="flex flex-col items-center justify-center gap-1 rounded-xl px-1 py-3 transition hover:bg-purple-50 hover:text-purple-700">
+                <i class="fa-solid fa-house text-lg"></i>
+                <span>Home</span>
+            </a>
+
+            <a href="/templates.html"
+               aria-current="page"
+               class="flex flex-col items-center justify-center gap-1 rounded-xl bg-purple-50 px-1 py-3 text-purple-700 transition hover:bg-purple-100">
+                <i class="fa-regular fa-images text-lg"></i>
+                <span>Templates</span>
+            </a>
+
+            <a href="/projects.html"
+               class="flex flex-col items-center justify-center gap-1 rounded-xl px-1 py-3 transition hover:bg-purple-50 hover:text-purple-700">
+                <i class="fa-regular fa-folder-open text-lg"></i>
+                <span>Projects</span>
+            </a>
+
+            <a href="/brands.html"
+               class="flex flex-col items-center justify-center gap-1 rounded-xl px-1 py-3 transition hover:bg-purple-50 hover:text-purple-700">
+                <i class="fa-solid fa-palette text-lg"></i>
+                <span>Brands</span>
+            </a>
+
+            <a href="/ai.html"
+               class="flex flex-col items-center justify-center gap-1 rounded-xl px-1 py-3 transition hover:bg-purple-50 hover:text-purple-700">
+                <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+                <span>AI tools</span>
+            </a>
+        </nav>
+
+        <!-- Create Button -->
+        <a href="/create.html"
+           aria-label="Create a design"
+           title="Create a design"
+           class="mt-4 flex h-11 w-11 items-center justify-center rounded-full bg-purple-600 text-2xl text-white transition hover:bg-purple-700">
+            +
+        </a>
+    </aside>
+
+    <!-- MAIN LAYOUT -->
+    <div class="min-w-0 md:ml-20">
+
+        <!-- TOP HEADER -->
+        <header class="border-b border-gray-100 bg-white">
+            <div class="flex min-h-[68px] flex-wrap items-center justify-between gap-4 px-5 py-4 lg:px-10">
+
+                <!-- Brand Name -->
+                <a href="/index.html"
+                   class="bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 bg-clip-text text-3xl font-extrabold italic tracking-tight text-transparent">
+                    Canva
+                </a>
+
+                <!-- Navigation -->
+                <nav class="flex flex-wrap items-center gap-4 text-sm font-medium text-gray-700">
+                    <a href="/index.html" class="transition hover:text-purple-600">Home</a>
+                    <a href="/templates.html" aria-current="page" class="font-semibold text-purple-700">Templates</a>
+                    <a href="/projects.html" class="transition hover:text-purple-600">Projects</a>
+                    <a href="/brands.html" class="transition hover:text-purple-600">Brands</a>
+                    <a href="/ai.html" class="transition hover:text-purple-600">AI tools</a>
+                </nav>
+
+                <a href="/projects.html"
+                   class="rounded-lg bg-[#8b3dff] px-5 py-3 text-sm font-semibold text-white transition hover:bg-purple-700">
+                    My projects
+                </a>
+            </div>
+        <div class="flex flex-wrap items-center gap-3 text-sm"><!-- ACCOUNT --></div>
+        </header>
+<!-- FLASH -->
+
+        <!-- HERO SECTION -->
+        <section class="overflow-hidden bg-gradient-to-b from-[#f1e8ff] via-[#faf6ff] to-white px-5 py-14 md:px-10 md:py-20">
+
+            <div class="mx-auto max-w-5xl text-center">
+
+                <p class="mb-5 text-sm font-bold uppercase tracking-[0.15em] text-purple-700">
+                    Design inspiration starts here
+                </p>
+
+                <h1 class="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+                    Find a template for
+                    <span class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-500 bg-clip-text text-transparent">
+                        anything
+                    </span>
+                </h1>
+
+                <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-gray-600 sm:text-lg">
+                    Explore beautiful templates for social media, presentations,
+                    posters, resumes, invitations, and more.
+                </p>
+
+                <!-- Search Form -->
+                <form action="/templates.html"
+                      method="get"
+                      class="mx-auto mt-8 flex w-full max-w-2xl min-w-0 items-center gap-2 rounded-2xl border border-gray-200 bg-white p-2 shadow-lg">
+
+                    <i class="fa-solid fa-magnifying-glass pl-3 text-lg text-gray-400"></i>
+
+                    <input type="search"
+                           name="search" value="<!-- SEARCH -->"
+                           placeholder="Search templates, topics, or styles..."
+                           aria-label="Search templates"
+                           class="min-w-0 flex-1 border-0 bg-transparent px-2 py-3 text-sm outline-none sm:text-base">
+
+                    <button type="submit"
+                            class="shrink-0 rounded-xl bg-[#8b3dff] px-4 py-3 text-sm font-semibold text-white transition hover:bg-purple-700 sm:px-5">
+                        Search
+                    </button>
+                </form>
+
+                <!-- Popular Searches -->
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm">
+                    <span class="text-gray-500">Popular:</span>
+
+                    <a href="/category/social-media"
+                       class="rounded-full border border-purple-100 bg-white px-4 py-2 transition hover:bg-purple-50">
+                        Instagram posts
+                    </a>
+
+                    <a href="/category/presentations"
+                       class="rounded-full border border-purple-100 bg-white px-4 py-2 transition hover:bg-purple-50">
+                        Presentations
+                    </a>
+
+                    <a href="/category/business"
+                       class="rounded-full border border-purple-100 bg-white px-4 py-2 transition hover:bg-purple-50">
+                        Business
+                    </a>
+
+                    <a href="/category/education"
+                       class="rounded-full border border-purple-100 bg-white px-4 py-2 transition hover:bg-purple-50">
+                        Education
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="px-5 py-12 lg:px-10">
+
+            <div class="mx-auto max-w-[1400px]">
+
+                <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <p class="text-sm font-semibold uppercase tracking-widest text-purple-600">
+                            Explore
+                        </p>
+                        <h2 class="mt-2 text-3xl font-bold sm:text-4xl">
+                            Browse by category
+                        </h2>
+                    </div>
+
+                    <p class="text-sm text-gray-500">
+                        Choose a category to get started
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+
+                    <a href="/category/social-media"
+                       class="rounded-2xl border border-gray-100 bg-[#fce7f3] p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-pink-500 text-2xl text-white">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <h3 class="mt-4 font-bold">Social media</h3>
+                        <p class="mt-1 text-xs text-gray-600">Posts and stories</p>
+                    </a>
+
+                    <a href="/category/presentations"
+                       class="rounded-2xl border border-gray-100 bg-[#ede9fe] p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-purple-600 text-2xl text-white">
+                            <i class="fa-solid fa-display"></i>
+                        </div>
+                        <h3 class="mt-4 font-bold">Presentations</h3>
+                        <p class="mt-1 text-xs text-gray-600">Slides and pitches</p>
+                    </a>
+
+                    <a href="/category/business"
+                       class="rounded-2xl border border-gray-100 bg-[#dbeafe] p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-500 text-2xl text-white">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h3 class="mt-4 font-bold">Business</h3>
+                        <p class="mt-1 text-xs text-gray-600">Professional designs</p>
+                    </a>
+
+                    <a href="/category/education"
+                       class="rounded-2xl border border-gray-100 bg-[#fef3c7] p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-2xl text-white">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="mt-4 font-bold">Education</h3>
+                        <p class="mt-1 text-xs text-gray-600">Learning resources</p>
+                    </a>
+
+                    <a href="/category/print"
+                       class="rounded-2xl border border-gray-100 bg-[#dcfce7] p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-green-600 text-2xl text-white">
+                            <i class="fa-solid fa-print"></i>
+                        </div>
+                        <h3 class="mt-4 font-bold">Print</h3>
+                        <p class="mt-1 text-xs text-gray-600">Posters and flyers</p>
+                    </a>
+
+                    <a href="/category/personal"
+                       class="rounded-2xl border border-gray-100 bg-[#ffedd5] p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
+                        <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-orange-500 text-2xl text-white">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h3 class="mt-4 font-bold">Personal</h3>
+                        <p class="mt-1 text-xs text-gray-600">Cards and invites</p>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL MEDIA TEMPLATES -->
+        <section class="mx-auto max-w-[1400px] px-5 py-5 lg:px-10"><!-- FILTERS --></section>
+<!-- RESULTS -->
+<div class="<!-- GAL_HIDE -->">
+<section id="social-media" class="bg-gray-50 px-5 py-12 lg:px-10">
+
+            <div class="mx-auto max-w-[1400px]">
+
+                <div class="mb-7 flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <p class="mb-2 text-sm font-semibold text-purple-600">MAKE IT SOCIAL</p>
+                        <h2 class="text-2xl font-bold sm:text-3xl">Social media templates</h2>
+                        <p class="mt-2 text-gray-500">Make your posts stand out.</p>
+                    </div>
+
+                    <a href="/projects.html"
+                       class="shrink-0 font-semibold text-purple-700 hover:underline">
+                        View projects →
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+<!-- GRID_SOCIAL_MEDIA -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PRESENTATION TEMPLATES -->
+        <section id="presentations" class="px-5 py-12 lg:px-10">
+
+            <div class="mx-auto max-w-[1400px]">
+
+                <div class="mb-7">
+                    <p class="mb-2 text-sm font-semibold text-purple-600">SHARE YOUR IDEAS</p>
+                    <h2 class="text-2xl font-bold sm:text-3xl">Presentation templates</h2>
+                    <p class="mt-2 text-gray-500">Share your ideas with confidence.</p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<!-- GRID_PRESENTATIONS -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BUSINESS SECTION -->
+        <section id="business" class="bg-[#faf5ff] px-5 py-14 lg:px-10">
+
+            <div class="mx-auto grid max-w-[1200px] items-center gap-8 md:grid-cols-2">
+
+                <div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-purple-700">For your business</p>
+
+                    <h2 class="mt-3 text-3xl font-bold leading-tight sm:text-4xl">
+                        Look professional everywhere
+                    </h2>
+
+                    <p class="mt-4 leading-8 text-gray-600">
+                        Create polished business cards, reports, proposals, and marketing materials
+                        with ready-made designs.
+                    </p>
+
+                    <a href="/brands.html"
+                       class="mt-6 inline-block rounded-xl bg-[#8b3dff] px-6 py-3 font-semibold text-white transition hover:bg-purple-700">
+                        Explore brand tools
+                    </a>
+                </div>
+
+                <img src="/assets/photos/photo-1454165804606-c3d57bc86b40.jpg"
+                     alt="Business planning and documents"
+                     class="h-72 w-full rounded-3xl object-cover shadow-md">
+
+            </div>
+        <div class="mx-auto mt-8 grid max-w-[1400px] gap-5 sm:grid-cols-2 lg:grid-cols-3"><!-- GRID_BUSINESS --></div></section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="px-5 py-14 lg:px-10">
+
+            <div class="mx-auto grid max-w-[1200px] items-center gap-8 md:grid-cols-2">
+
+                <img src="/assets/photos/photo-1503676260728-1c00da094a0b.jpg"
+                     alt="Student studying"
+                     class="h-72 w-full rounded-3xl object-cover shadow-md">
+
+                <div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-purple-700">
+                        For students and teachers
+                    </p>
+
+                    <h2 class="mt-3 text-3xl font-bold leading-tight sm:text-4xl">
+                        Make learning more creative
+                    </h2>
+
+                    <p class="mt-4 leading-8 text-gray-600">
+                        Find classroom presentations, worksheets, study planners, and educational posters.
+                    </p>
+
+                    <a href="/category/education"
+                       class="mt-6 inline-block rounded-xl border border-purple-200 bg-white px-6 py-3 font-semibold transition hover:bg-purple-50">
+                        Explore designs
+                    </a>
+                </div>
+
+            </div>
+        <div class="mx-auto mt-8 grid max-w-[1400px] gap-5 sm:grid-cols-2 lg:grid-cols-3"><!-- GRID_EDUCATION --></div></section>
+
+        <!-- PRINT TEMPLATES -->
+        <section id="print" class="bg-gray-50 px-5 py-12 lg:px-10">
+
+            <div class="mx-auto max-w-[1400px]">
+
+                <div class="mb-7">
+                    <p class="mb-2 text-sm font-semibold text-purple-600">READY TO PRINT</p>
+                    <h2 class="text-2xl font-bold sm:text-3xl">Print templates</h2>
+                    <p class="mt-2 text-gray-500">Design something worth displaying.</p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+<!-- GRID_PRINT -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PERSONAL TEMPLATES -->
+        <section id="personal" class="px-5 py-12 lg:px-10">
+
+            <div class="mx-auto max-w-[1400px]">
+
+                <div class="mb-7">
+                    <p class="mb-2 text-sm font-semibold text-purple-600">MAKE IT PERSONAL</p>
+                    <h2 class="text-2xl font-bold sm:text-3xl">Personal templates</h2>
+                    <p class="mt-2 text-gray-500">Make every occasion feel special.</p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+<!-- GRID_PERSONAL -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- AI TOOLS CTA -->
+        <section class="bg-gray-50 px-5 py-12 lg:px-10"><h2 class="mb-7 text-2xl font-bold sm:text-3xl">More design formats</h2><div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"><!-- GRID_EXTRA --></div></section></div>
+<section class="px-5 py-12 lg:px-10">
+
+            <div class="mx-auto max-w-[1400px] rounded-3xl bg-gradient-to-r from-purple-700 via-purple-600 to-blue-600 p-8 text-white md:p-12">
+
+                <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+
+                    <div>
+                        <p class="text-sm font-bold uppercase tracking-widest text-purple-100">
+                            Create faster
+                        </p>
+
+                        <h2 class="mt-3 text-3xl font-bold sm:text-4xl">
+                            Make your next idea happen
+                        </h2>
+
+                        <p class="mt-3 max-w-xl leading-7 text-purple-100">
+                            Explore AI-inspired tools and discover new ways to start your next design.
+                        </p>
+                    </div>
+
+                    <a href="/ai.html"
+                       class="shrink-0 rounded-xl bg-white px-6 py-3 font-semibold text-purple-700 transition hover:bg-purple-50">
+                        Explore AI tools →
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-[#18121f] px-6 py-10 text-white lg:px-10">
+
+            <div class="mx-auto max-w-[1400px]">
+
+                <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+                    <div>
+                        <a href="/index.html"
+                           class="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-3xl font-extrabold italic text-transparent">
+                            Canva
+                        </a>
+
+                        <p class="mt-4 max-w-xs text-sm leading-7 text-gray-400">
+                            A student-created website inspired by Canva's creative platform.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="font-bold">Explore</h3>
+                        <div class="mt-4 flex flex-col gap-3 text-sm text-gray-400">
+                            <a href="/index.html" class="transition hover:text-white">Home</a>
+                            <a href="/templates.html" class="transition hover:text-white">Templates</a>
+                            <a href="/projects.html" class="transition hover:text-white">Projects</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="font-bold">Create</h3>
+                        <div class="mt-4 flex flex-col gap-3 text-sm text-gray-400">
+                            <a href="/brands.html" class="transition hover:text-white">Brands</a>
+                            <a href="/ai.html" class="transition hover:text-white">AI tools</a>
+                            <a href="/category/social-media" class="transition hover:text-white">Social media</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="font-bold">About this project</h3>
+                        <p class="mt-4 text-sm leading-7 text-gray-400">
+                            A learning project built with HTML and Tailwind CSS.
+                        </p>
+                        <a href="/index.html" class="mt-3 inline-block text-sm text-white hover:underline">
+                            Back to home ↑
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="mt-10 border-t border-gray-700 pt-5 text-xs text-gray-400">
+                    <p>Student website recreation project. Canva is a trademark of Canva Pty Ltd.</p>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+<script src="/js/render.js" defer></script>
+<script src="/js/layout.js" defer></script>
+</body>
+</html>

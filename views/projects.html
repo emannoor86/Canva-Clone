@@ -1,0 +1,485 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Canva Clone</title>
+    <link href="/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="/icons/css/all.min.css">
+</head>
+
+<body class="min-h-screen bg-[#faf8ff] text-gray-900">
+
+<div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside class="hidden w-20 shrink-0 flex-col items-center border-r border-gray-200 bg-white py-5 md:flex lg:w-24">
+
+        <!-- Canva Logo -->
+        <a href="/index.html" title="Canva Home"
+           class="mb-8 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 via-purple-600 to-pink-500 text-2xl font-black italic text-white shadow-md">
+            C
+        </a>
+
+        <!-- Sidebar Navigation -->
+        <nav class="flex w-full flex-col items-center gap-2">
+
+            <a href="/index.html"
+               class="flex w-16 flex-col items-center gap-1 rounded-2xl px-2 py-3 text-gray-500 transition hover:bg-purple-50 hover:text-purple-600">
+                <i class="fa-solid fa-house text-xl"></i>
+                <span class="text-xs font-medium">Home</span>
+            </a>
+
+            <a href="/templates.html"
+               class="flex w-16 flex-col items-center gap-1 rounded-2xl px-2 py-3 text-gray-500 transition hover:bg-purple-50 hover:text-purple-600">
+                <i class="fa-regular fa-images text-xl"></i>
+                <span class="text-xs font-medium">Templates</span>
+            </a>
+
+            <a href="/projects.html"
+               class="flex w-16 flex-col items-center gap-1 rounded-2xl bg-purple-50 px-2 py-3 text-purple-700">
+                <i class="fa-regular fa-folder-open text-xl"></i>
+                <span class="text-xs font-semibold">Projects</span>
+            </a>
+
+            <a href="/brands.html"
+               class="flex w-16 flex-col items-center gap-1 rounded-2xl px-2 py-3 text-gray-500 transition hover:bg-purple-50 hover:text-purple-600">
+                <i class="fa-solid fa-palette text-xl"></i>
+                <span class="text-xs font-medium">Brands</span>
+            </a>
+
+            <a href="/ai.html"
+               class="flex w-16 flex-col items-center gap-1 rounded-2xl px-2 py-3 text-gray-500 transition hover:bg-purple-50 hover:text-purple-600">
+                <i class="fa-solid fa-wand-magic-sparkles text-xl"></i>
+                <span class="text-xs font-medium">AI tools</span>
+            </a>
+
+        </nav>
+
+        <!-- Create Button -->
+        <a href="/create.html" title="Create a design"
+           class="mt-6 flex h-12 w-12 items-center justify-center rounded-full bg-purple-600 text-xl text-white shadow-md transition hover:scale-105 hover:bg-purple-700">
+            <i class="fa-solid fa-plus"></i>
+        </a>
+
+        <!-- Workspace Links -->
+        <div class="mt-8 hidden w-full border-t border-gray-100 px-2 pt-5 lg:block">
+            <p class="mb-3 text-center text-[10px] font-bold uppercase tracking-wider text-gray-400">
+                Workspace
+            </p>
+
+            <a href="/projects.html"
+               class="mb-1 flex flex-col items-center gap-1 rounded-xl bg-purple-50 px-1 py-3 text-purple-700">
+                <i class="fa-solid fa-layer-group"></i>
+                <span class="text-[11px]">My work</span>
+            </a>
+
+            <a href="/brands.html"
+               class="flex flex-col items-center gap-1 rounded-xl px-1 py-3 text-gray-500 hover:bg-gray-50 hover:text-purple-600">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span class="text-[11px]">Brand kits</span>
+            </a>
+        </div>
+
+        <!-- Bottom Profile Icon -->
+        <div class="mt-auto pt-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-pink-400 to-purple-600 font-bold text-white">
+                U
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="min-w-0 flex-1">
+
+        <!-- Top Navigation -->
+        <header class="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-4 border-b border-gray-200 bg-white/95 px-5 py-4 backdrop-blur md:px-8">
+
+            <div class="flex flex-wrap items-center gap-5">
+
+                <!-- Brand Name -->
+                <a href="/index.html"
+                   class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-500 bg-clip-text text-2xl font-extrabold italic tracking-tight text-transparent">
+                    Canva
+                </a>
+
+                <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium text-gray-600">
+                    <a href="/index.html" class="transition hover:text-purple-600">Home</a>
+                    <a href="/templates.html" class="transition hover:text-purple-600">Templates</a>
+                    <a href="/projects.html" class="font-semibold text-purple-700">Projects</a>
+                    <a href="/brands.html" class="transition hover:text-purple-600">Brands</a>
+                    <a href="/ai.html" class="transition hover:text-purple-600">AI tools</a>
+                </nav>
+
+            </div>
+
+            <a href="/create.html"
+               class="inline-flex items-center gap-2 rounded-xl bg-purple-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-purple-700 sm:px-5">
+                <i class="fa-solid fa-plus"></i>
+                <span>New design</span>
+            </a>
+
+        <div class="flex flex-wrap items-center gap-3 text-sm"><!-- ACCOUNT --></div>
+        </header>
+<!-- FLASH -->
+
+        <!-- Welcome Section -->
+        <section class="px-5 py-10 md:px-10 md:py-14">
+
+            <div class="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+
+                <div>
+                    <p class="text-sm font-bold uppercase tracking-[0.2em] text-purple-600">
+                        Your creative space
+                    </p>
+
+                    <h1 class="mt-3 text-4xl font-extrabold tracking-tight md:text-5xl">
+                        Your projects<span class="text-purple-600">.</span>
+                    </h1>
+
+                    <p class="mt-4 max-w-2xl text-base leading-7 text-gray-500 md:text-lg">
+                        Keep your designs, ideas, and creative work together in one place.
+                        Your next great idea starts here.
+                    </p>
+                </div>
+
+                <a href="/create.html"
+                   class="inline-flex items-center justify-center gap-2 self-start rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 px-6 py-3 font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:shadow-lg">
+                    <i class="fa-solid fa-plus"></i>
+                    Create a design
+                </a>
+
+            </div>
+
+            <!-- Search -->
+            <form action="/projects.html" method="get"
+                  class="mt-8 flex max-w-2xl flex-col gap-2 rounded-2xl border border-gray-200 bg-white p-2 shadow-sm sm:flex-row">
+
+                <div class="flex min-w-0 flex-1 items-center gap-3 px-3">
+                    <i class="fa-solid fa-magnifying-glass text-gray-400"></i>
+
+                    <input
+                        type="search"
+                        name="search" value="<!-- SEARCH -->"
+                        placeholder="Search your projects..."
+                        class="min-w-0 flex-1 bg-transparent py-3 outline-none placeholder:text-gray-400 focus:ring-0">
+                </div>
+
+                <button type="submit"
+                        class="rounded-xl bg-purple-600 px-6 py-3 font-semibold text-white transition hover:bg-purple-700">
+                    Search
+                </button>
+
+            </form>
+
+            <!-- Filter Links -->
+            <div class="mt-8 flex flex-wrap gap-3 border-b border-gray-200 pb-5 text-sm">
+
+                <a href="#all-projects"
+                   class="rounded-full bg-purple-600 px-5 py-2.5 font-semibold text-white shadow-sm">
+                    All projects
+                </a>
+
+                <a href="#recent"
+                   class="rounded-full border border-gray-200 bg-white px-5 py-2.5 text-gray-600 transition hover:border-purple-300 hover:bg-purple-50 hover:text-purple-700">
+                    Recent
+                </a>
+
+                <a href="#recent"
+                   class="rounded-full border border-gray-200 bg-white px-5 py-2.5 text-gray-600 transition hover:border-purple-300 hover:bg-purple-50 hover:text-purple-700">
+                    Designs
+                </a>
+
+                <a href="#examples"
+                   class="rounded-full border border-gray-200 bg-white px-5 py-2.5 text-gray-600 transition hover:border-purple-300 hover:bg-purple-50 hover:text-purple-700">
+                    Inspiration
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Quick Start -->
+        <section class="px-5 md:px-10">
+
+            <div>
+                <h2 class="text-2xl font-bold md:text-3xl">Start something new</h2>
+                <p class="mt-2 text-gray-500">Choose a starting point for your next project.</p>
+            </div>
+
+            <div class="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
+
+                <a href="/category/social-media"
+                   class="group rounded-2xl border border-gray-200 bg-white p-5 transition hover:-translate-y-1 hover:border-purple-200 hover:shadow-lg">
+
+                    <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-pink-100 text-2xl text-pink-600 transition group-hover:bg-pink-200">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+
+                    <h3 class="mt-5 font-bold">Social media post</h3>
+                    <p class="mt-2 text-sm leading-6 text-gray-500">Create content for your social channels.</p>
+                    <p class="mt-4 text-sm font-semibold text-purple-600">Browse templates →</p>
+
+                </a>
+
+                <a href="/category/presentations"
+                   class="group rounded-2xl border border-gray-200 bg-white p-5 transition hover:-translate-y-1 hover:border-purple-200 hover:shadow-lg">
+
+                    <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-2xl text-blue-600 transition group-hover:bg-blue-200">
+                        <i class="fa-solid fa-chart-column"></i>
+                    </div>
+
+                    <h3 class="mt-5 font-bold">Presentation</h3>
+                    <p class="mt-2 text-sm leading-6 text-gray-500">Turn your ideas into beautiful slides.</p>
+                    <p class="mt-4 text-sm font-semibold text-purple-600">Browse templates →</p>
+
+                </a>
+
+                <a href="/category/print"
+                   class="group rounded-2xl border border-gray-200 bg-white p-5 transition hover:-translate-y-1 hover:border-purple-200 hover:shadow-lg">
+
+                    <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-purple-100 text-2xl text-purple-600 transition group-hover:bg-purple-200">
+                        <i class="fa-regular fa-image"></i>
+                    </div>
+
+                    <h3 class="mt-5 font-bold">Poster or flyer</h3>
+                    <p class="mt-2 text-sm leading-6 text-gray-500">Design something worth sharing.</p>
+                    <p class="mt-4 text-sm font-semibold text-purple-600">Browse templates →</p>
+
+                </a>
+
+                <a href="/ai.html"
+                   class="group rounded-2xl border border-gray-200 bg-white p-5 transition hover:-translate-y-1 hover:border-purple-200 hover:shadow-lg">
+
+                    <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-green-100 text-2xl text-green-600 transition group-hover:bg-green-200">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+
+                    <h3 class="mt-5 font-bold">AI creation</h3>
+                    <p class="mt-2 text-sm leading-6 text-gray-500">Explore AI-inspired creative tools.</p>
+                    <p class="mt-4 text-sm font-semibold text-purple-600">Explore AI tools →</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Project Gallery -->
+        <section id="all-projects" class="px-5 py-14 md:px-10">
+
+            <div class="flex flex-wrap items-end justify-between gap-4">
+
+                <div>
+                    <h2 class="text-2xl font-bold md:text-3xl">Your creative collection</h2>
+                    <p class="mt-2 text-gray-500">Manage your saved designs from your personal workspace.</p>
+                </div>
+
+                <a href="/templates.html"
+                   class="text-sm font-semibold text-purple-600 transition hover:text-purple-800 hover:underline">
+                    Explore all templates →
+                </a>
+
+            </div>
+
+            <div id="recent" class="mt-7 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+
+                <!-- DESIGNS -->
+            </div>
+
+        </section>
+
+        <!-- Original example projects (inspiration only; not saved user designs) -->
+        <section id="examples" class="px-5 pb-14 md:px-10">
+
+            <div class="flex flex-wrap items-end justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-bold md:text-3xl">Example projects</h2>
+                    <p class="mt-2 text-gray-500">Explore these example projects for your workspace.</p>
+                </div>
+                <a href="/templates.html" class="text-sm font-semibold text-purple-600 transition hover:text-purple-800 hover:underline">
+                    Explore all templates →
+                </a>
+            </div>
+
+            <div class="mt-7 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+
+                <!-- Project 1 -->
+                <article
+                         class="overflow-hidden rounded-2xl border border-gray-200 bg-white transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <a href="/template/fashion-lifestyle">
+                        <img
+                            src="/assets/photos/photo-1490481651871-ab68de25d43d.jpg"
+                            alt="Fashion inspiration project"
+                            class="h-56 w-full object-cover transition duration-300 group-hover:scale-105">
+                    </a>
+
+                    <div class="p-5">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 class="font-bold">Fashion moodboard</h3>
+                            <span class="rounded-full bg-purple-100 px-3 py-1 text-xs font-semibold text-purple-700">Design</span>
+                        </div>
+
+                        <p class="mt-2 text-sm leading-6 text-gray-500">
+                            A visual collection of fashion ideas and inspiration.
+                        </p>
+
+                        <div class="mt-5 flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-xs text-gray-400">Example project</span>
+                            <a href="/template/fashion-lifestyle" class="text-sm font-semibold text-purple-600 hover:underline">Open template →</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 2 -->
+                <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <a href="/template/professional-presentation">
+                        <img
+                            src="/assets/photos/photo-1454165804606-c3d57bc86b40.jpg"
+                            alt="Business presentation project"
+                            class="h-56 w-full object-cover">
+                    </a>
+
+                    <div class="p-5">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 class="font-bold">Business presentation</h3>
+                            <span class="rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">Slides</span>
+                        </div>
+
+                        <p class="mt-2 text-sm leading-6 text-gray-500">
+                            A clean layout for sharing professional business ideas.
+                        </p>
+
+                        <div class="mt-5 flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-xs text-gray-400">Example project</span>
+                            <a href="/template/professional-presentation" class="text-sm font-semibold text-purple-600 hover:underline">Open template →</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Project 3 -->
+                <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <a href="/template/food-cafe">
+                        <img
+                            src="/assets/photos/photo-1540189549336-e6e99c3679fe.jpg"
+                            alt="Food social media project"
+                            class="h-56 w-full object-cover">
+                    </a>
+
+                    <div class="p-5">
+
+                        <div class="flex items-center justify-between gap-3">
+                            <h3 class="font-bold">Cafe social campaign</h3>
+                            <span class="rounded-full bg-pink-100 px-3 py-1 text-xs font-semibold text-pink-700">Social</span>
+                        </div>
+
+                        <p class="mt-2 text-sm leading-6 text-gray-500">
+                            Creative ideas for promoting a cafe on social media.
+                        </p>
+
+                        <div class="mt-5 flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-xs text-gray-400">Example project</span>
+                            <a href="/template/food-cafe" class="text-sm font-semibold text-purple-600 hover:underline">Open template →</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Inspiration Banner -->
+        <section id="inspiration" class="px-5 pb-14 md:px-10">
+
+            <div class="overflow-hidden rounded-3xl bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-500 p-8 text-white shadow-lg md:p-12">
+
+                <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+
+                    <div>
+                        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-white/80">
+                            A little inspiration
+                        </p>
+
+                        <h2 class="mt-3 text-3xl font-extrabold leading-tight md:text-4xl">
+                            Every great design starts with an idea.
+                        </h2>
+
+                        <p class="mt-4 max-w-2xl leading-7 text-white/85">
+                            Explore ready-made templates, build your brand, or try AI tools to find a new creative direction.
+                        </p>
+                    </div>
+
+                    <div class="flex shrink-0 flex-wrap gap-3">
+
+                        <a href="/templates.html"
+                           class="rounded-xl bg-white px-5 py-3 font-semibold text-purple-700 transition hover:bg-gray-100">
+                            Explore templates
+                        </a>
+
+                        <a href="/brands.html"
+                           class="rounded-xl border border-white/60 px-5 py-3 font-semibold text-white transition hover:bg-white/10">
+                            Manage your brand
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-gray-200 bg-white px-5 py-8 md:px-10">
+
+            <div class="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+
+                <div>
+                    <a href="/index.html"
+                       class="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-500 bg-clip-text text-2xl font-extrabold italic tracking-tight text-transparent">
+                        Canva
+                    </a>
+
+                    <p class="mt-2 text-sm text-gray-500">
+                        A creative space for every idea.
+                    </p>
+                </div>
+
+                <nav class="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-600">
+                    <a href="/index.html" class="hover:text-purple-600">Home</a>
+                    <a href="/templates.html" class="hover:text-purple-600">Templates</a>
+                    <a href="/projects.html" class="hover:text-purple-600">Projects</a>
+                    <a href="/brands.html" class="hover:text-purple-600">Brands</a>
+                    <a href="/ai.html" class="hover:text-purple-600">AI tools</a>
+                </nav>
+
+            </div>
+
+            <p class="mt-7 border-t border-gray-100 pt-5 text-xs text-gray-400">
+                © 2026 Canva Clone. Created for learning purposes.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="/js/render.js" defer></script>
+<script src="/js/layout.js" defer></script>
+</body>
+</html>
+

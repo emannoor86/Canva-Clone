@@ -1,0 +1,11 @@
+const router=require('express').Router();
+const c=require('../controllers/designController');
+const {requireAuth}=require('../middleware/auth');
+router.get(['/projects','/projects.html','/dashboard','/dashboard.html'],requireAuth,c.dashboard);
+router.get(['/create','/create.html'],requireAuth,c.createPage);
+router.post('/designs',requireAuth,c.create);
+router.get('/designs/:id/editor',requireAuth,c.editor);
+router.post('/designs/:id/update',requireAuth,c.update);
+router.post('/designs/:id/rename',requireAuth,c.rename);
+router.post('/designs/:id/delete',requireAuth,c.remove);
+module.exports=router;
